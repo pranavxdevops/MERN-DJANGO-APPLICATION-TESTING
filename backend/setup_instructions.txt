@@ -1,0 +1,6 @@
+After you build and run containers, run these to initialize the Django DB:
+
+docker-compose exec backend python manage.py makemigrations
+docker-compose exec backend python manage.py migrate
+docker-compose exec backend python manage.py createsuperuser  # optional
+docker-compose exec backend python manage.py collectstatic --noinput
